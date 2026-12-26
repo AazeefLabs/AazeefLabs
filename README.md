@@ -1,25 +1,20 @@
-
-<!-- ====================================================== -->
-<!--                  AAZEEFLABS PROFILE                    -->
-<!-- ====================================================== -->
+<!-- AAZEEFLABS PROFILE README -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:172554,100:06B6D4&height=220&section=header&text=AazeefLabs&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Aspiring%20DevOps%20Engineer&descSize=17&descAlignY=55" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:172554,100:06B6D4&height=220&section=header&text=AazeefLabs&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Aspiring%20DevOps%20Engineer&descSize=17&descAlignY=56" />
 
-<a href="https://github.com/AazeefLabs">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Aazeef+%F0%9F%91%8B;Full+Stack+Developer+%F0%9F%92%BB;Aspiring+DevOps+Engineer+%E2%9A%99%EF%B8%8F;Building+Ideas+Into+Digital+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=06B6D4&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Aazeef+%F0%9F%91%8B;Full+Stack+Developer;Building+Modern+Web+Applications;Exploring+DevOps+%26+Cloud+Engineering;Think.+Build.+Automate.+Innovate." alt="Animated introduction" />
 
 <br/>
 
-<a href="https://github.com/AazeefLabs">
-<img src="https://komarev.com/ghpvc/?username=AazeefLabs&label=PROFILE+VIEWS&color=06B6D4&style=for-the-badge" />
-</a>
+<a href="https://github.com/AazeefLabs"><img src="https://img.shields.io/badge/GitHub-AazeefLabs-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/aazeef-softwareengineer/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+<a href="mailto:aazeef969@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-<a href="https://github.com/AazeefLabs?tab=followers">
-<img src="https://img.shields.io/github/followers/AazeefLabs?style=for-the-badge&logo=github&color=blue" />
-</a>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=AazeefLabs&label=PROFILE%20VIEWS&color=06B6D4&style=flat-square" alt="Profile views"/>
 
 </div>
 
@@ -27,143 +22,103 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Aazeef**, a technology enthusiast passionate about building modern software applications and exploring the world of DevOps engineering.
+Hi, I'm **Aazeef** — a developer focused on building useful, modern web applications and steadily growing my skills in software engineering.
 
-- 💻 Interested in Full Stack Web Development.
-- ⚙️ Aspiring DevOps & Cloud Engineer.
-- 🌱 Continuously learning new technologies and tools.
-- 🚀 Interested in building scalable applications and digital products.
-- 🔧 Exploring automation, cloud infrastructure and CI/CD.
-- 🎯 Working towards becoming a professional Software Engineer.
+- 💻 Focused on **Full Stack Web Development**.
+- ⚙️ Currently exploring **DevOps and Cloud Engineering**.
+- 🌱 Learning by building projects and practising new technologies.
+- 🚀 Interested in scalable applications, automation and deployment.
 - 🌍 Based in Sri Lanka.
 
-> "Turning ideas into code, and code into meaningful solutions."
+> “Think. Build. Automate. Innovate.”
 
----
+## 💻 Technology Stack
 
-## 💻 Full Stack Development
+*Technologies I work with and continue to develop my skills in.*
 
-### 🎨 Frontend Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vue,angular,bootstrap,tailwind&theme=dark" />
+### Frontend
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vue,bootstrap,tailwind&theme=dark" alt="Frontend technologies"/>
 </p>
 
-### ⚙️ Backend Development
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,java&theme=dark" />
+### Backend
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python&theme=dark" alt="Backend technologies"/>
 </p>
 
-### 🗄️ Database & API
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,postgres,postman&theme=dark" />
+### Databases & API
+<p>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,postman&theme=dark" alt="Database and API tools"/>
 </p>
 
----
-
-## ☁️ DevOps & Cloud Engineering
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,azure,jenkins,githubactions,terraform,ansible,bash&theme=dark" />
+### Tools
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm&theme=dark" alt="Development tools"/>
 </p>
 
-**Areas of Interest**
+## ☁️ DevOps & Cloud — Currently Learning
 
-- Cloud Computing & Infrastructure
-- Linux Administration
-- Containerization & Orchestration
-- CI/CD Pipelines
-- Infrastructure as Code (IaC)
-- Configuration Management
-- Automation & GitOps
-- Networking & Server Management
-
-*Currently exploring and developing skills in DevOps and Cloud Engineering.*
-
----
-
-## 🧰 Tools & Technologies
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,figma,npm,vite&theme=dark" />
+<p>
+<img src="https://skillicons.dev/icons?i=linux,docker,kubernetes,aws,azure,jenkins,githubactions,terraform,ansible,bash&theme=dark" alt="DevOps and cloud technologies"/>
 </p>
 
----
+My current learning path includes:
 
-## 📊 GitHub Analytics
+- Linux fundamentals and server administration
+- Cloud computing and infrastructure
+- Docker and container orchestration
+- CI/CD pipelines and GitHub Actions
+- Infrastructure as Code
+- Configuration management and automation
+- Networking and deployment fundamentals
+
+## 📈 GitHub Activity
+
+You can explore my public repositories, contributions and development activity here:
+
+<a href="https://github.com/AazeefLabs?tab=repositories">Browse my repositories</a> ·
+<a href="https://github.com/AazeefLabs?tab=overview">View my GitHub activity</a>
+
+## 🐍 Contribution Snake
+
+The contribution animation is generated automatically by the repository's GitHub Actions workflow. It may take a few minutes after the workflow's first run to appear.
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AazeefLabs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AazeefLabs&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=AazeefLabs&theme=tokyonight&hide_border=true" />
-
+<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" width="100%"/>
 </div>
 
----
+## 🚀 Projects
 
-## 🐍 Contribution Journey
+I'm developing practical projects across areas such as:
 
-<div align="center">
+- Full Stack Web Applications
+- Business and Management Systems
+- REST API and database-driven applications
+- Deployment and automation
 
-<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+Project links will be added here as the repositories are published.
 
-</div>
+## 🎯 Current Focus
 
----
-
-## 🚀 Projects & Development
-
-I am interested in creating practical software solutions through:
-
-- 🌐 Full Stack Web Applications
-- 🏢 Business & Management Systems
-- 🔌 REST API Development
-- ☁️ Cloud-Based Applications
-- ⚙️ Automation & Deployment Solutions
-
-More projects and source code will be showcased here as they are published.
-
----
-
-## 🎯 Currently Learning
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,linux,terraform,ansible,jenkins,githubactions&theme=dark" />
-</p>
-
-- Advanced Full Stack Development
-- DevOps Engineering
-- Cloud Infrastructure
-- CI/CD Automation
-- System Design & Software Architecture
-
----
+- Strengthening Full Stack development skills
+- Building complete frontend-to-backend applications
+- Learning DevOps workflows and cloud fundamentals
+- Improving software design and deployment practices
 
 ## 🤝 Connect With Me
 
 <div align="center">
 
-<a href="https://github.com/AazeefLabs">
-<img src="https://img.shields.io/badge/GitHub-AazeefLabs-181717?style=for-the-badge&logo=github" />
-</a>
+<a href="https://github.com/AazeefLabs"><img src="https://img.shields.io/badge/GitHub-AazeefLabs-181717?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/aazeef-softwareengineer/"><img src="https://img.shields.io/badge/LinkedIn-Aazeef-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
+<a href="mailto:aazeef969@gmail.com"><img src="https://img.shields.io/badge/Gmail-aazeef969%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
-</div>
+<br/><br/>
 
----
+### 💡 BUILD. LEARN. INNOVATE. REPEAT.
 
-<div align="center">
+**AAZEEFLABS | Engineering Digital Possibilities**
 
-### 💡 Build. Learn. Innovate. Repeat.
-
-**AazeefLabs | Engineering Digital Possibilities**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:172554,100:09090B&height=120&section=footer" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:172554,100:09090B&height=120&section=footer" alt="Footer"/>
 
 </div>
