@@ -62,6 +62,20 @@ I'm **Aazeef**, a Full Stack Developer from Sri Lanka with a growing focus on De
 
 <br/>
 
+<br/>
+
+## 🎓 EDUCATION
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/education-banner.svg" width="100%" alt="Bachelor of Software Engineering Honours, The Open University of Sri Lanka, Undergraduate" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Undergraduate+%40+The+Open+University+of+Sri+Lanka;Bachelor+of+Software+Engineering+%5BHONS%5D" alt="Animated education details" />
+</p>
+
+<br/>
+
 ## TECH STACK & TOOLKIT
 
 <p align="center"><sub>Tools and technologies across application development, infrastructure and delivery.</sub></p>
