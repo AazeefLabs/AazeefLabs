@@ -1,31 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360">
-<defs>
- <radialGradient id="bg"><stop stop-color="#102b49"/><stop offset="1" stop-color="#050914"/></radialGradient>
- <radialGradient id="core"><stop stop-color="#48e4d0" stop-opacity=".3"/><stop offset="1" stop-color="#0a1830" stop-opacity="0"/></radialGradient>
- <linearGradient id="line"><stop stop-color="#5ce4d2"/><stop offset=".55" stop-color="#4b8cff"/><stop offset="1" stop-color="#b17cff"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<rect width="1100" height="360" rx="22" fill="url(#bg)"/>
-<circle cx="800" cy="180" r="180" fill="url(#core)"/>
-<g fill="none" stroke="url(#line)" stroke-width="1.8" opacity=".8" filter="url(#glow)">
- <g transform="translate(800 180)">
-  <g>
-   <ellipse rx="132" ry="132"/><ellipse rx="132" ry="49"/><ellipse rx="132" ry="92"/>
-   <ellipse rx="49" ry="132"/><ellipse rx="92" ry="132"/>
-   <path d="M-132 0H132M0-132V132"/>
-   <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/>
-  </g>
-  <g opacity=".55"><ellipse rx="172" ry="48" transform="rotate(-24)"/><ellipse rx="172" ry="48" transform="rotate(36)"/></g>
- </g>
-</g>
-<circle cx="800" cy="180" r="5" fill="#a9fff1" filter="url(#glow)"/>
-<g fill="#dceafa" font-family="Inter,Segoe UI,Arial,sans-serif">
- <text x="74" y="105" font-size="15" letter-spacing="5" fill="#68dccc">INDEPENDENT DEVELOPER · SRI LANKA</text>
- <text x="70" y="174" font-size="55" font-weight="700" letter-spacing="1">AAZEEFLABS</text>
- <text x="74" y="216" font-size="23" fill="#b9cbe2">Full Stack Developer</text>
- <text x="74" y="260" font-size="16" fill="#8ea9c8">Build thoughtfully. Connect systems. Ship with confidence.</text>
- <text x="74" y="315" font-size="12" letter-spacing="3" fill="#5ed8cb">BUILD  /  CONNECT  /  SHIP</text>
-</g>
-<path d="M70 285H440" stroke="#2a5572" stroke-width="1"/>
-<circle cx="70" cy="285" r="3" fill="#5ce4d2"/>
-</svg>
+<defs><radialGradient id="bg"><stop stop-color="#102b49"/><stop offset="1" stop-color="#050914"/></radialGradient><radialGradient id="core"><stop stop-color="#48e4d0" stop-opacity=".3"/><stop offset="1" stop-color="#0a1830" stop-opacity="0"/></radialGradient><linearGradient id="line"><stop stop-color="#5ce4d2"/><stop offset=".55" stop-color="#4b8cff"/><stop offset="1" stop-color="#b17cff"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1100" height="360" rx="22" fill="url(#bg)"/><circle cx="800" cy="180" r="180" fill="url(#core)"/>
+<g fill="none" stroke="url(#line)" stroke-width="1.8" opacity=".8" filter="url(#glow)"><g transform="translate(800 180)"><g><ellipse rx="132" ry="132"/><ellipse rx="132" ry="49"/><ellipse rx="132" ry="92"/><ellipse rx="49" ry="132"/><ellipse rx="92" ry="132"/><path d="M-132 0H132M0-132V132"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></g><g opacity=".55"><ellipse rx="172" ry="48" transform="rotate(-24)"/><ellipse rx="172" ry="48" transform="rotate(36)"/></g></g></g><circle cx="800" cy="180" r="5" fill="#a9fff1" filter="url(#glow)"/>
+<g fill="#dceafa" font-family="Inter,Segoe UI,Arial,sans-serif"><text x="74" y="105" font-size="15" letter-spacing="5" fill="#68dccc">INDEPENDENT DEVELOPER · SRI LANKA</text><text x="70" y="174" font-size="55" font-weight="700" letter-spacing="1">AAZEEFLABS</text><text x="74" y="220" font-size="22" font-weight="600">FULL STACK DEVELOPER</text><text x="74" y="254" font-size="22" font-weight="600" fill="#68dccc">ASPIRING DEVOPS ENGINEER</text><path d="M70 285H440" stroke="#2a5572"/><circle cx="70" cy="285" r="3" fill="#5ce4d2"/><text x="74" y="315" font-size="12" letter-spacing="3" fill="#5ed8cb">BUILD  /  AUTOMATE  /  DEPLOY</text></g></svg>
