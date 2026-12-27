@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="190" viewBox="0 0 1100 190">
+<defs>
+  <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#a855f7"><animate attributeName="stop-color" values="#a855f7;#22d3ee;#ec4899;#a855f7" dur="7s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#ec4899;#a855f7;#22d3ee" dur="7s" repeatCount="indefinite"/></stop>
+  </linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="5" y="5" width="1090" height="180" rx="24" fill="#080d20" stroke="url(#grad)" stroke-width="3"/>
+<path d="M25 40 Q180 4 340 36 T680 35 T1075 32 M25 155 Q190 185 355 155 T700 155 T1075 150" fill="none" stroke="url(#grad)" stroke-width="1.5" opacity=".4"/>
+<g filter="url(#glow)">
+  <text x="52" y="83" font-size="42" fill="#d8b4fe">✦</text>
+  <text x="1048" y="83" text-anchor="end" font-size="42" fill="#67e8f9">✦</text>
+</g>
+<text x="550" y="52" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="5" fill="url(#grad)">EDUCATION &amp; QUALIFICATION</text>
+<text x="550" y="101" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" fill="#f8fafc">Bachelor of Software Engineering [HONS]</text>
+<text x="550" y="133" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="20" fill="#cbd5e1">The Open University of Sri Lanka (OUSL)</text>
+<rect x="432" y="148" width="236" height="27" rx="13.5" fill="#21113e" stroke="url(#grad)" stroke-width="1.5"/>
+<text x="550" y="167" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#e9d5ff">UNDERGRADUATE</text>
+<circle cx="80" cy="130" r="4" fill="#22d3ee"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="1020" cy="130" r="4" fill="#c084fc"><animate attributeName="opacity" values="1;.2;1" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>
