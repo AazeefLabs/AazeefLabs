@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="130" viewBox="0 0 1100 130">
+<defs><linearGradient id="g"><stop stop-color="#68dccc"><animate attributeName="stop-color" values="#68dccc;#8b5cf6;#ff6b9d;#68dccc" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#4b8cff"><animate attributeName="stop-color" values="#4b8cff;#fbbf24;#68dccc;#4b8cff" dur="8s" repeatCount="indefinite"/></stop></linearGradient></defs>
+<rect width="1100" height="130" rx="18" fill="#07111f"/>
+<path d="M20 20H1080M20 110H1080" stroke="url(#g)" stroke-width="2" opacity=".8"/>
+<circle cx="60" cy="65" r="5" fill="#68dccc"><animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/></circle>
+<circle cx="1040" cy="65" r="5" fill="#a78bfa"><animate attributeName="r" values="4;8;4" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="550" y="76" text-anchor="middle" fill="url(#g)" font-family="Inter,Segoe UI,Arial" font-size="25" font-weight="700" letter-spacing="5">AAZEEFLABS · ENGINEERING DIGITAL POSSIBILITIES</text>
+</svg>
