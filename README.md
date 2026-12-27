@@ -8,6 +8,14 @@
 <img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/aazeeflabs-hero.svg" width="100%" alt="AazeefLabs — animated 3D developer identity" />
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=68DCCC&center=true&vCenter=true&width=760&lines=FULL+STACK+DEVELOPER;ASPIRING+DEVOPS+ENGINEER;BUILDING+%7C+AUTOMATING+%7C+LEARNING" alt="Animated developer role typing banner" />
+</p>
+
+<p align="center">
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="320" alt="Animated developer coding" />
+</p>
+
+<p align="center">
   <strong>FULL STACK DEVELOPER</strong>
   &nbsp; <sub>×</sub> &nbsp;
   <strong>ASPIRING DEVOPS ENGINEER</strong>
@@ -84,6 +92,12 @@ I'm **Aazeef**, a Full Stack Developer from Sri Lanka with a growing focus on De
 </p>
 
 <sub>DevOps, cloud, monitoring and security tools are part of my ongoing learning roadmap.</sub>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-React%20%7C%20Vue%20%7C%20JavaScript-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="Frontend tools" />
+  <img src="https://img.shields.io/badge/Backend-Node.js%20%7C%20PHP%20%7C%20Python-68A063?style=for-the-badge&logo=node.js&logoColor=white" alt="Backend tools" />
+  <img src="https://img.shields.io/badge/Cloud%20%26%20DevOps-Linux%20%7C%20Docker%20%7C%20CI%2FCD-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Cloud and DevOps tools" />
+</p>
 
 <br/>
 
@@ -178,9 +192,20 @@ My project showcase will grow here as I publish and document more work. Until th
 
 ---
 
+<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/footer.svg" width="100%" alt="Animated AAZEEFLABS footer" />
+
+<br/><br/>
+
 <sub><strong>AAZEEFLABS</strong> · Engineering digital possibilities.</sub>
 
 </div>## 📊 GitHub Analytics & Activity
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AazeefLabs&label=PROFILE%20VIEWS&color=0e8c83&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/AazeefLabs?label=Followers&style=for-the-badge&color=6f42c1&logo=github" alt="GitHub followers" />
+</p>
+
+## 📊 GitHub Analytics & Activity
 
 <p align="center">
   <img src="https://github-readme-stats-fast.vercel.app/api?username=AazeefLabs&show_icons=true&bg_color=07111f&title_color=68dccc&text_color=dceafa&icon_color=68dccc&hide_border=true" width="58%" alt="AazeefLabs GitHub statistics" />
