@@ -11,9 +11,9 @@
 
 # AAZEEFLABS
 
-### Aazeef · Full Stack Developer & Aspiring DevOps Engineer
+### FULL STACK DEVELOPER  ·  ASPIRING DEVOPS ENGINEER
 
-**Building full-stack applications and growing into DevOps, cloud and automation.**
+Building modern web applications · Cloud infrastructure · Automation
 
 <br/>
 
@@ -51,32 +51,36 @@ I enjoy learning by making things, understanding how the pieces fit together, an
 
 <br/>
 
-## Technologies & tools
+## TECH STACK & TOOLKIT
 
-<p><sub>My development toolkit and the technologies I'm exploring as I grow across Full Stack and DevOps engineering.</sub></p>
+<p align="center"><sub>Tools and technologies across application development, infrastructure and delivery.</sub></p>
 
-### Frontend development
-<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/frontend-tools.svg" width="100%" alt="Frontend tools and technology icons" />
+### 01 — Frontend & UI
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,nextjs,bootstrap,tailwind,sass,vite,figma&theme=dark" alt="HTML CSS JavaScript TypeScript React Vue Next.js Bootstrap Tailwind Sass Vite Figma" />
+</p>
 
-### Backend development & APIs
-<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/backend-tools.svg" width="100%" alt="Backend and API technology icons" />
+### 02 — Backend & API engineering
+<p align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,java,cs,dotnet,graphql,nginx&theme=dark" alt="Node.js Express PHP Laravel Python Java C sharp dotnet GraphQL Nginx" />
+</p>
 
-### Databases & developer tools
-<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/data-tools.svg" width="100%" alt="Database and developer tool icons" />
+### 03 — Databases, version control & developer tools
+<p align="center">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,git,github,githubactions,vscode,postman,npm,yarn&theme=dark" alt="MySQL PostgreSQL MongoDB SQLite Redis Git GitHub GitHub Actions VS Code Postman npm Yarn" />
+</p>
 
-### DevOps, cloud & infrastructure
-<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/devops-tools.svg" width="100%" alt="DevOps, cloud and infrastructure tool icons" />
+### 04 — DevOps, cloud & infrastructure
+<p align="center">
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,aws,azure,gcp,jenkins,terraform,ansible,githubactions,nginx&theme=dark" alt="Linux Bash Docker Kubernetes AWS Azure Google Cloud Jenkins Terraform Ansible GitHub Actions Nginx" />
+</p>
 
-| Learning track | Tools and technologies |
-|---|---|
-| Linux & scripting | Linux, Bash, shell scripting |
-| Containers | Docker, Kubernetes, Helm |
-| Cloud platforms | AWS, Microsoft Azure, Google Cloud |
-| CI/CD | GitHub Actions, Jenkins |
-| Infrastructure as Code | Terraform, Ansible |
-| Web & networking | Nginx, Traefik, DNS, HTTP/HTTPS |
-| Monitoring | Prometheus, Grafana |
-| Code quality | SonarQube |
+### 05 — Monitoring, security & operations
+<p align="center">
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,kibana,sonarqube,cloudflare,gitlab,vercel&theme=dark" alt="Prometheus Grafana Elasticsearch Kibana SonarQube Cloudflare GitLab Vercel" />
+</p>
+
+<sub>DevOps, cloud, monitoring and security tools are part of my ongoing learning roadmap.</sub>
 
 <br/>
 
