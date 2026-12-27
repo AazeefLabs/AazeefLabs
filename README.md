@@ -11,9 +11,9 @@
 
 # AAZEEFLABS
 
-### Aazeef · Full Stack Developer
+### Aazeef · Full Stack Developer & Aspiring DevOps Engineer
 
-**I build for the web. I'm learning how to ship, scale and automate it.**
+**Building full-stack applications and growing into DevOps, cloud and automation.**
 
 <br/>
 
@@ -41,64 +41,42 @@
 
 ## A little about me
 
-I'm **Aazeef**, a developer from Sri Lanka interested in the full journey of software — from the first interface to the backend, database and deployment.
+I'm **Aazeef**, a Full Stack Developer from Sri Lanka and an aspiring DevOps Engineer. I enjoy building web applications and learning how to deploy, automate, monitor and scale them.
 
 I enjoy learning by making things, understanding how the pieces fit together, and improving projects one step at a time.
 
-- **Right now:** building my Full Stack development foundation.
-- **Growing towards:** DevOps, cloud infrastructure and automation.
-- **I value:** readable code, useful products and learning through practice.
+- **Role:** Full Stack Developer.
+- **Career direction:** Aspiring DevOps Engineer.
+- **Focus:** web development, cloud infrastructure, CI/CD and automation.
 
 <br/>
 
-## What I work with
+## Technologies & tools
 
-<p><sub>Technologies I've worked with and continue to practise. This isn't a claim of expert-level experience in every tool.</sub></p>
+<p><sub>My development toolkit and the technologies I'm exploring as I grow across Full Stack and DevOps engineering.</sub></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 / Frontend</h3>
-      **HTML · CSS · JavaScript · React · Vue · Bootstrap · Tailwind**
-      <p><sub>Interfaces · Responsive layouts · UI components</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 / Backend</h3>
-      **Node.js · Express · PHP · Laravel · Python**
-      <p><sub>Server-side logic · APIs · Application structure</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 / Data & APIs</h3>
-      **MySQL · MongoDB · SQLite · Postman**
-      <p><sub>Relational data · NoSQL · API testing</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 / Daily tools</h3>
-      **Git · GitHub · VS Code · Figma · npm**
-      <p><sub>Version control · Editor · Design · Packages</sub></p>
-    </td>
-  </tr>
-</table>
+### Frontend development
+<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/frontend-tools.svg" width="100%" alt="Frontend tools and technology icons" />
 
-<br/>
+### Backend development & APIs
+<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/backend-tools.svg" width="100%" alt="Backend and API technology icons" />
 
-## The next layer: DevOps & cloud
+### Databases & developer tools
+<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/data-tools.svg" width="100%" alt="Database and developer tool icons" />
 
-<p><sub>Currently exploring these tools and concepts as part of my learning path.</sub></p>
+### DevOps, cloud & infrastructure
+<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/devops-tools.svg" width="100%" alt="DevOps, cloud and infrastructure tool icons" />
 
-<div align="center">
-  **Linux · Bash · Docker · Kubernetes · AWS · Azure · GitHub Actions · Jenkins · Terraform · Ansible**
-</div>
-
-| Learning area | What I'm working towards |
+| Learning track | Tools and technologies |
 |---|---|
-| Linux & scripting | Command line, shell basics and server administration |
-| Containers | Docker fundamentals and Kubernetes concepts |
-| Cloud | Understanding AWS and Azure services |
-| CI/CD | Automating build, test and deployment workflows |
-| Infrastructure | Terraform, configuration and repeatable environments |
+| Linux & scripting | Linux, Bash, shell scripting |
+| Containers | Docker, Kubernetes, Helm |
+| Cloud platforms | AWS, Microsoft Azure, Google Cloud |
+| CI/CD | GitHub Actions, Jenkins |
+| Infrastructure as Code | Terraform, Ansible |
+| Web & networking | Nginx, Traefik, DNS, HTTP/HTTPS |
+| Monitoring | Prometheus, Grafana |
+| Code quality | SonarQube |
 
 <br/>
 
