@@ -66,30 +66,42 @@ I'm **Aazeef**, a Full Stack Developer from Sri Lanka with a growing focus on De
 
 <p align="center"><sub>Tools and technologies across application development, infrastructure and delivery.</sub></p>
 
+<br/>
+
 ### 01 — Frontend & UI
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,nextjs,bootstrap,tailwind,sass,vite,figma&theme=dark" alt="HTML CSS JavaScript TypeScript React Vue Next.js Bootstrap Tailwind Sass Vite Figma" />
 </p>
+
+<br/><br/>
 
 ### 02 — Backend & API engineering
 <p align="center">
 <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,java,cs,dotnet,graphql,nginx&theme=dark" alt="Node.js Express PHP Laravel Python Java C sharp dotnet GraphQL Nginx" />
 </p>
 
+<br/><br/>
+
 ### 03 — Databases, version control & developer tools
 <p align="center">
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,git,github,githubactions,vscode,postman,npm,yarn&theme=dark" alt="MySQL PostgreSQL MongoDB SQLite Redis Git GitHub GitHub Actions VS Code Postman npm Yarn" />
 </p>
+
+<br/><br/>
 
 ### 04 — DevOps, cloud & infrastructure
 <p align="center">
 <img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,aws,azure,gcp,jenkins,terraform,ansible,githubactions,nginx&theme=dark" alt="Linux Bash Docker Kubernetes AWS Azure Google Cloud Jenkins Terraform Ansible GitHub Actions Nginx" />
 </p>
 
+<br/><br/>
+
 ### 05 — Monitoring, security & operations
 <p align="center">
 <img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch,kibana,sonarqube,cloudflare,gitlab,vercel&theme=dark" alt="Prometheus Grafana Elasticsearch Kibana SonarQube Cloudflare GitLab Vercel" />
 </p>
+
+<br/>
 
 <sub>DevOps, cloud, monitoring and security tools are part of my ongoing learning roadmap.</sub>
 
