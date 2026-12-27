@@ -7,10 +7,6 @@
 
 <img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/aazeeflabs-hero.svg" width="100%" alt="AazeefLabs — animated 3D developer identity" />
 
-<br/>
-
-# AAZEEFLABS
-
 <p align="center">
   <strong>FULL STACK DEVELOPER</strong>
   &nbsp; <sub>×</sub> &nbsp;
