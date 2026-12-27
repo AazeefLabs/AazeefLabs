@@ -11,43 +11,50 @@
 
 # AAZEEFLABS
 
-### FULL STACK DEVELOPER  ·  ASPIRING DEVOPS ENGINEER
+<p align="center">
+  <strong>FULL STACK DEVELOPER</strong>
+  &nbsp; <sub>×</sub> &nbsp;
+  <strong>ASPIRING DEVOPS ENGINEER</strong>
+</p>
 
-Building modern web applications · Cloud infrastructure · Automation
+<p align="center">
+  Building web applications · Engineering reliable backends · Exploring cloud & automation
+</p>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/AazeefLabs">
+    <img src="https://img.shields.io/badge/GITHUB-Explore%20my%20work-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/aazeef-softwareengineer/">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:aazeef969@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-<a href="https://github.com/AazeefLabs">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20my%20work-111827?style=flat-square&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/aazeef-softwareengineer/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:aazeef969@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say%20hello-BB4B4B?style=flat-square&logo=gmail&logoColor=white" />
-</a>
+---
 
-<br/><br/>
+## ABOUT ME
 
+I'm **Aazeef**, a Full Stack Developer from Sri Lanka with a growing focus on DevOps and Cloud Engineering. I enjoy creating complete web applications and understanding how to build, deploy, automate and maintain them.
 
-
-<br/>
-
-
-
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3>FULL STACK DEVELOPMENT</h3>
+      <sub>Frontend · Backend · APIs · Databases</sub>
+    </td>
+    <td align="center" width="50%">
+      <h3>DEVOPS & CLOUD</h3>
+      <sub>Linux · CI/CD · Containers · Cloud · Automation</sub>
+    </td>
+  </tr>
+</table>
 </div>
-
-<br/>
-
-## A little about me
-
-I'm **Aazeef**, a Full Stack Developer from Sri Lanka and an aspiring DevOps Engineer. I enjoy building web applications and learning how to deploy, automate, monitor and scale them.
-
-I enjoy learning by making things, understanding how the pieces fit together, and improving projects one step at a time.
-
-- **Role:** Full Stack Developer.
-- **Career direction:** Aspiring DevOps Engineer.
-- **Focus:** web development, cloud infrastructure, CI/CD and automation.
 
 <br/>
 
@@ -141,9 +148,5 @@ I'm working towards becoming a well-rounded engineer: someone who can take an id
 <br/><br/>
 
 <sub>AAZEEFLABS · Engineering digital possibilities.</sub>
-
-<br/><br/>
-
-
 
 </div>
