@@ -121,28 +121,63 @@ My project showcase will grow here as I publish and document more work. Until th
 
 <br/>
 
-## GitHub, in progress
-
-<p align="center"><a href="https://github.com/AazeefLabs?tab=repositories">Explore my repositories and current work →</a></p>
-
-<br/>
-
-## Outside the code
-
-I'm working towards becoming a well-rounded engineer: someone who can take an idea, build the product, understand the infrastructure behind it and keep improving it.
-
-**One step, one project, one better version at a time.**
-
-<br/>
+---
 
 <div align="center">
 
-<a href="https://github.com/AazeefLabs">GitHub</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/aazeef-softwareengineer/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="mailto:aazeef969@gmail.com">Email</a>
+<a href="https://github.com/AazeefLabs?tab=repositories">
+  <img src="https://img.shields.io/badge/🚀_EXPLORE_REPOSITORIES-171B32?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories" />
+</a>
 
 <br/><br/>
 
-<sub>AAZEEFLABS · Engineering digital possibilities.</sub>
+# GitHub, in progress
+
+<a href="https://github.com/AazeefLabs?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore_my_repositories_and_current_work-087EA4?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories and current work" />
+</a>
+
+<br/><br/>
+
+---
+
+<br/>
+
+## 🎯 Outside the code
+
+<p>
+  I'm working towards becoming a well-rounded engineer: someone who can take an idea,
+  build the product, understand the infrastructure behind it and keep improving it.
+</p>
+
+<br/>
+
+<table>
+  <tr>
+    <td align="center">
+      <h3>💡 One step, one project, one better version at a time.</h3>
+    </td>
+  </tr>
+</table>
+
+<br/><br/>
+
+<a href="https://github.com/AazeefLabs">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/aazeef-softwareengineer/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:aazeef969@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<br/><br/><br/>
+
+---
+
+<sub><strong>AAZEEFLABS</strong> · Engineering digital possibilities.</sub>
 
 </div>
