@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:070B18,35:101B3D,70:173B66,100:087E8B&height=8&section=header" width="100%" />
+<img src="https://raw.githubusercontent.com/AazeefLabs/AazeefLabs/main/assets/aazeeflabs-hero.svg" width="100%" alt="AazeefLabs — animated 3D developer identity" />
 
 <br/>
 
@@ -29,11 +29,11 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1100&color=55D6C2&center=true&vCenter=true&width=650&lines=Designing+clean+web+experiences;Connecting+frontends+to+reliable+backends;Learning+DevOps+one+deployment+at+a+time" alt="A short introduction" />
+
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=AazeefLabs&style=flat-square&color=0E8A8A&label=PROFILE+VISITS" alt="Profile visits" />
+
 
 </div>
 
@@ -59,24 +59,24 @@ I enjoy learning by making things, understanding how the pieces fit together, an
   <tr>
     <td width="50%" valign="top">
       <h3>01 / Frontend</h3>
-      <img src="https://skillicons.dev/icons?i=html,css,js,react,vue,bootstrap,tailwind&theme=dark" alt="HTML CSS JavaScript React Vue Bootstrap Tailwind" />
+      **HTML · CSS · JavaScript · React · Vue · Bootstrap · Tailwind**
       <p><sub>Interfaces · Responsive layouts · UI components</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>02 / Backend</h3>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python&theme=dark" alt="Node.js Express PHP Laravel Python" />
+      **Node.js · Express · PHP · Laravel · Python**
       <p><sub>Server-side logic · APIs · Application structure</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>03 / Data & APIs</h3>
-      <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,postman&theme=dark" alt="MySQL MongoDB SQLite Postman" />
+      **MySQL · MongoDB · SQLite · Postman**
       <p><sub>Relational data · NoSQL · API testing</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>04 / Daily tools</h3>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,npm&theme=dark" alt="Git GitHub VS Code Figma npm" />
+      **Git · GitHub · VS Code · Figma · npm**
       <p><sub>Version control · Editor · Design · Packages</sub></p>
     </td>
   </tr>
@@ -89,7 +89,7 @@ I enjoy learning by making things, understanding how the pieces fit together, an
 <p><sub>Currently exploring these tools and concepts as part of my learning path.</sub></p>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker,kubernetes,aws,azure,githubactions,jenkins,terraform,ansible&theme=dark" alt="Linux Bash Docker Kubernetes AWS Azure GitHub Actions Jenkins Terraform Ansible" />
+  **Linux · Bash · Docker · Kubernetes · AWS · Azure · GitHub Actions · Jenkins · Terraform · Ansible**
 </div>
 
 | Learning area | What I'm working towards |
@@ -138,12 +138,7 @@ My project showcase will grow here as I publish and document more work. Until th
 
 ## GitHub, in progress
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AazeefLabs&show_icons=true&hide_border=true&bg_color=0D1117&title_color=55D6C2&icon_color=6C8CFF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AazeefLabs&layout=compact&hide_border=true&bg_color=0D1117&title_color=55D6C2&text_color=C9D1D9" alt="Most used languages" />
-  <br/><br/>
-  <img width="72%" src="https://streak-stats.demolab.com?user=AazeefLabs&hide_border=true&background=0D1117&ring=55D6C2&fire=FFB86B&currStreakLabel=55D6C2&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />
-</div>
+<p align="center"><a href="https://github.com/AazeefLabs?tab=repositories">Explore my repositories and current work →</a></p>
 
 <br/>
 
@@ -167,6 +162,6 @@ I'm working towards becoming a well-rounded engineer: someone who can take an id
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:087E8B,50:173B66,100:070B18&height=8&section=footer" width="100%" />
+
 
 </div>
