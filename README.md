@@ -180,4 +180,72 @@ My project showcase will grow here as I publish and document more work. Until th
 
 <sub><strong>AAZEEFLABS</strong> · Engineering digital possibilities.</sub>
 
+</div>## 📊 GitHub Analytics & Activity
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=AazeefLabs&show_icons=true&bg_color=07111f&title_color=68dccc&text_color=dceafa&icon_color=68dccc&hide_border=true" width="58%" alt="AazeefLabs GitHub statistics" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AazeefLabs&layout=compact&bg_color=07111f&title_color=68dccc&text_color=dceafa&hide_border=true" width="38%" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AazeefLabs&theme=dark&hide_border=true&background=07111f&ring=68dccc&fire=68dccc&currStreakLabel=68dccc" width="70%" alt="GitHub contribution streak" />
+</p>
+
+<br/>
+
+---
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=68DCCC&center=true&vCenter=true&width=650&lines=GitHub%2C+in+progress+%F0%9F%9A%80;Building+projects%2C+learning+every+day;One+step%2C+one+project%2C+one+better+version." alt="Animated typing message" />
+
+<br/><br/>
+
+<a href="https://github.com/AazeefLabs?tab=repositories">
+  <img src="https://img.shields.io/badge/🚀_EXPLORE_REPOSITORIES-16213E?style=for-the-badge&logo=github&logoColor=68DCCC" alt="Explore repositories" />
+</a>
+
+<br/><br/>
+
+## 🎯 Outside the code
+
+<p align="center">
+  I'm working towards becoming a well-rounded engineer: someone who can take an idea,
+  build the product, understand the infrastructure behind it and keep improving it.
+</p>
+
+<br/>
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center">
+      <h3>💡 One step, one project, one better version at a time.</h3>
+    </td>
+  </tr>
+</table>
+
+<br/><br/>
+
+<a href="https://github.com/AazeefLabs">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/aazeef-softwareengineer/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;
+<a href="mailto:aazeef969@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=AazeefLabs&label=PROFILE%20VIEWS&color=0e8c83&style=for-the-badge" alt="Profile views" />
+
+<br/><br/>
+
+---
+
+<sub><strong>AAZEEFLABS</strong> · Engineering digital possibilities.</sub>
+
 </div>
